@@ -1,5 +1,3 @@
-# 5 → Styling in React Native
-
 ## Overview
 Styling plays a vital role in designing visually appealing React Native applications. This guide offers instructions and best practices for styling components using both inline styles and the `StyleSheet` API.
 
