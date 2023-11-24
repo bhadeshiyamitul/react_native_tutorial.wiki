@@ -1,6 +1,6 @@
 <!-- Custom Sidebar for React Native Tutorial Git Wiki -->
 
-1. **[Introduction to React Native](introduction-to-react-native.md)**
+1. **[1 → Introduction to React Native](1-introduction-to-react-native.md)**
     - Brief introduction, purpose, and advantages of React Native.
 
 2. **[Setting Up Development Environment](setting-up-development-environment.md)**
