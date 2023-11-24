@@ -1,5 +1,3 @@
-# 3 → Creating Your First React Native Project
-
 ## Overview
 Creating your first React Native project is an exciting step towards building mobile applications. This guide provides detailed instructions on initializing a new React Native project, explaining its structure, and running it on a simulator or emulator.
 
