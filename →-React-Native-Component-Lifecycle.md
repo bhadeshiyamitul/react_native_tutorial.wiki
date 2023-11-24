@@ -49,6 +49,7 @@ const FunctionalComponentLifecycle = () => {
 };
 
 export default FunctionalComponentLifecycle;
+```
 
 
 ## Lifecycle Methods Flow
