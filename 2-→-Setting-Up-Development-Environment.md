@@ -1,5 +1,3 @@
-# 2 → Setting Up Development Environment
-
 ## Overview
 Setting up the development environment for React Native is an essential step before starting a project. This guide provides step-by-step instructions to configure your system for React Native app development.
 
