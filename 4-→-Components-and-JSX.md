@@ -1,5 +1,3 @@
-# 4 → Components and JSX
-
 ## Overview
 Components and JSX are fundamental aspects of React Native app development. This guide provides an explanation of React Native components and the JSX syntax used for creating user interfaces.
 
