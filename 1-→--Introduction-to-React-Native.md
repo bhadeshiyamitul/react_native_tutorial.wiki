@@ -30,6 +30,23 @@ To start building with React Native:
 - [React Native Community](https://github.com/react-native-community): Community-driven resources, libraries, and tools.
 - [Expo](https://expo.dev/): A set of tools and services for building and deploying React Native apps.
 - [Awesome React Native](https://github.com/jondot/awesome-react-native): A curated list of awesome React Native resources, libraries, and more.
+- [React Native Directory](https://reactnative.directory/): A directory of libraries, tools, and other resources for React Native development.
+  
+### Useful Links:
+<h3 align="center">
+  <a href="https://reactnative.dev/docs/getting-started">Getting Started</a>
+  <span> · </span>
+  <a href="https://reactnative.dev/docs/tutorial">Learn the Basics</a>
+  <span> · </span>
+  <a href="https://reactnative.dev/showcase">Showcase</a>
+  <span> · </span>
+  <a href="https://reactnative.dev/docs/contributing">Contribute</a>
+  <span> · </span>
+  <a href="https://reactnative.dev/help">Community</a>
+  <span> · </span>
+  <a href="https://github.com/facebook/react-native/blob/HEAD/.github/SUPPORT.md">Support</a>
+</h3>
+
 
 ## Conclusion
 React Native offers a powerful framework for mobile app development, combining web development ease with native-like performance. Its flexibility, performance, and broad community support make it a preferred choice for mobile developers aiming for efficiency and innovation.
