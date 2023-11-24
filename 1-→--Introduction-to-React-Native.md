@@ -1,5 +1,3 @@
-# Introduction to React Native
-
 ## Overview
 React Native, developed by Facebook, is a framework for building cross-platform mobile applications using JavaScript and React. It has gained popularity due to its ability to create native-like experiences across iOS and Android platforms.
 
