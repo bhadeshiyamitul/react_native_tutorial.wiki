@@ -99,3 +99,8 @@
 
 # Conclusion
 - Summarize the key takeaways and encourage contributors to explore further or contribute to the wiki.
+
+---
+
+### Download "The Ultimate Guide to React Native Optimization 2023 Edition" PDF:
+[The Ultimate Guide to React Native Optimization 2023 Edition](https://github.com/mirbraintoo/react_native_tutorial/blob/main/The%20Ultimate%20Guide%20to%20React%20Native%20Optimization%202023%20Edition.pdf)
