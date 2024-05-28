@@ -102,8 +102,7 @@
 
 ---
 ### Download "The Ultimate Guide to React Native Optimization 2024 Edition.pdf" PDF:
-[The Ultimate Guide to React Native Optimization 2024 Edition.pdf]
-(https://github.com/bhadeshiyamitul/react_native_tutorial/blob/main/The%20Ultimate%20Guide%20to%20React%20Native%20Optimization%202024%20Edition.pdf)
+[The Ultimate Guide to React Native Optimization 2024 Edition.pdf](https://github.com/bhadeshiyamitul/react_native_tutorial/blob/main/The%20Ultimate%20Guide%20to%20React%20Native%20Optimization%202024%20Edition.pdf)
 
 ### Download "The Ultimate Guide to React Native Optimization 2023 Edition" PDF:
 [The Ultimate Guide to React Native Optimization 2023 Edition](https://github.com/mirbraintoo/react_native_tutorial/blob/main/The%20Ultimate%20Guide%20to%20React%20Native%20Optimization%202023%20Edition.pdf)
